@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gaji Karyawan Part-time</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <div class="container">
+        <h2>Gaji Karyawan Part-time</h2>
+
+        <!-- Form Input Periode -->
+        <form id="periodeForm">
+            <label for="nama">Nama Karyawan:</label>
+            <input type="text" id="nama" placeholder="Masukkan nama karyawan" required />
+
+            <label for="bulan">Pilih Bulan Mulai (tanggal 21):</label>
+            <select id="bulan" required>
+          <option value="">-- Pilih Bulan --</option>
+          <option value="0">Januari</option>
+          <option value="1">Februari</option>
+          <option value="2">Maret</option>
+          <option value="3">April</option>
+          <option value="4">Mei</option>
+          <option value="5">Juni</option>
+          <option value="6">Juli</option>
+          <option value="7">Agustus</option>
+          <option value="8">September</option>
+          <option value="9">Oktober</option>
+          <option value="10">November</option>
+          <option value="11">Desember</option>
+        </select>
+
+            <label for="tahun">Tahun:</label>
+            <input type="number" id="tahun" placeholder="Contoh: 2025" required />
+
+            <button type="submit">Generate Tanggal</button>
+        </form>
+
+        <!-- Tabel Input Kehadiran -->
+        <form id="gajiForm" style="display: none">
+            <table id="tabelTanggal">
+                <thead>
+                    <tr>
+                        <th>Tanggal</th>
+                        <th>Status</th>
+                        <th>Jam Kerja</th>
+                        <th>Istirahat</th>
+                        <th>Total Jam</th>
+                        <th>Upah Perhari</th>
+                    </tr>
+                </thead>
+                <tbody></tbody>
+            </table>
+            <button type="submit">Hitung Gaji</button>
+        </form>
+
+        <!-- Hasil -->
+        <div class="hasil" id="hasil"></div>
+        <button id="downloadPDF" style="display: none">Download PDF</button>
+    </div>
+
+    <!-- jsPDF & AutoTable -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf-autotable/3.5.28/jspdf.plugin.autotable.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
